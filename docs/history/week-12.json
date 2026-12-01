@@ -1,0 +1,45 @@
+{
+  "week": 12,
+  "final": true,
+  "archived_at": "2026-12-01T07:15:44+00:00",
+  "chopped": "Die Bienen",
+  "low_score": 106.02,
+  "teams": [
+    {
+      "team": "Die Bienen",
+      "team_id": 1806078,
+      "score": 106.02,
+      "chopped": true
+    },
+    {
+      "team": "Headless Vandemic",
+      "team_id": 1805651,
+      "score": 111.34,
+      "chopped": false
+    },
+    {
+      "team": "Jouer Tellement Fort",
+      "team_id": 1805649,
+      "score": 116.7,
+      "chopped": false
+    },
+    {
+      "team": "The Chopfather",
+      "team_id": 1805644,
+      "score": 122.46,
+      "chopped": false
+    },
+    {
+      "team": "Franchise Revolution",
+      "team_id": 1805654,
+      "score": 123.64,
+      "chopped": false
+    },
+    {
+      "team": "Heads Will Roll",
+      "team_id": 1805647,
+      "score": 137.1,
+      "chopped": false
+    }
+  ]
+}
