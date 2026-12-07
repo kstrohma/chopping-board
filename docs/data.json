@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:28:25+00:00",
+  "generated_at": "2026-12-07T00:43:35+00:00",
   "league_id": 350513,
   "season": 2026,
   "week": 13,
@@ -9,9 +9,9 @@
   "rho": 0.15,
   "bust": 0.03,
   "teams_live": 6,
-  "players_yet_to_play": 12,
-  "players_finished": 36,
-  "players_in_progress": 7,
+  "players_yet_to_play": 5,
+  "players_finished": 43,
+  "players_in_progress": 0,
   "teams": [
     {
       "team": "Die Bienen",
@@ -30,11 +30,25 @@
     {
       "team": "Franchise Revolution",
       "team_id": 1805654,
-      "projection": 132.90394025082634,
+      "projection": 131.679998,
       "banked": 109.68,
-      "median": 129.0536297449009,
-      "p10": 116.39625183319892,
-      "p90": 152.19758222806544,
+      "median": 127.97142693700235,
+      "p10": 115.2352708384037,
+      "p90": 151.2385308889412,
+      "chop_prob": 0.0,
+      "bottom2_prob": 0.0,
+      "safety": 1.0,
+      "starters": 8,
+      "to_play": 1
+    },
+    {
+      "team": "The Chopfather",
+      "team_id": 1805644,
+      "projection": 127.89000100000001,
+      "banked": 96.200001,
+      "median": 124.55801704646815,
+      "p10": 109.96614295230376,
+      "p90": 147.1959764358628,
       "chop_prob": 0.0,
       "bottom2_prob": 0.0,
       "safety": 1.0,
@@ -42,29 +56,15 @@
       "to_play": 2
     },
     {
-      "team": "The Chopfather",
-      "team_id": 1805644,
-      "projection": 128.91740616547457,
-      "banked": 96.200001,
-      "median": 125.49153264990336,
-      "p10": 110.95467084743376,
-      "p90": 148.2265802427701,
-      "chop_prob": 0.0,
-      "bottom2_prob": 0.00014,
-      "safety": 1.0,
-      "starters": 8,
-      "to_play": 3
-    },
-    {
       "team": "Headless Vandemic",
       "team_id": 1805651,
       "projection": 99.4999959,
       "banked": 75.7199999,
-      "median": 96.87287550256949,
-      "p10": 85.72815152156156,
-      "p90": 114.21276162525221,
+      "median": 97.07205139960158,
+      "p10": 85.75418458878598,
+      "p90": 114.0558659550639,
       "chop_prob": 0.0,
-      "bottom2_prob": 0.49162,
+      "bottom2_prob": 0.4089,
       "safety": 1.0,
       "starters": 8,
       "to_play": 2
@@ -72,30 +72,30 @@
     {
       "team": "Jouer Tellement Fort",
       "team_id": 1805649,
-      "projection": 129.46989090410887,
-      "banked": 127.560001,
-      "median": 129.33719173719385,
-      "p10": 128.60202141650174,
-      "p90": 130.31918491659337,
+      "projection": 127.46,
+      "banked": 127.46,
+      "median": 127.46,
+      "p10": 127.46,
+      "p90": 127.46,
       "chop_prob": 0.0,
       "bottom2_prob": 0.0,
       "safety": 1.0,
       "starters": 8,
-      "to_play": 3
+      "to_play": 0
     },
     {
       "team": "Heads Will Roll",
       "team_id": 1805647,
-      "projection": 96.69741851570053,
-      "banked": 94.8,
-      "median": 96.51581231285263,
-      "p10": 95.65480733028754,
-      "p90": 97.79270532856788,
+      "projection": 94.7,
+      "banked": 94.7,
+      "median": 94.7,
+      "p10": 94.7,
+      "p90": 94.7,
       "chop_prob": 0.0,
-      "bottom2_prob": 0.50824,
+      "bottom2_prob": 0.5911,
       "safety": 1.0,
       "starters": 8,
-      "to_play": 2
+      "to_play": 0
     }
   ]
 }
