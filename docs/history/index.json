@@ -95,6 +95,14 @@
       "archived_at": "2026-12-01T07:15:44+00:00",
       "json": "history/week-12.json",
       "csv": "history/week-12.csv"
+    },
+    {
+      "week": 13,
+      "chopped": "Headless Vandemic",
+      "low_score": 82.52,
+      "archived_at": "2026-12-08T09:01:44+00:00",
+      "json": "history/week-13.json",
+      "csv": "history/week-13.csv"
     }
   ]
 }

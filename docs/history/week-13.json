@@ -1,0 +1,39 @@
+{
+  "week": 13,
+  "final": true,
+  "archived_at": "2026-12-08T09:01:44+00:00",
+  "chopped": "Headless Vandemic",
+  "low_score": 82.52,
+  "teams": [
+    {
+      "team": "Headless Vandemic",
+      "team_id": 1805651,
+      "score": 82.52,
+      "chopped": true
+    },
+    {
+      "team": "Heads Will Roll",
+      "team_id": 1805647,
+      "score": 94.7,
+      "chopped": false
+    },
+    {
+      "team": "Franchise Revolution",
+      "team_id": 1805654,
+      "score": 113.88,
+      "chopped": false
+    },
+    {
+      "team": "The Chopfather",
+      "team_id": 1805644,
+      "score": 120.7,
+      "chopped": false
+    },
+    {
+      "team": "Jouer Tellement Fort",
+      "team_id": 1805649,
+      "score": 127.46,
+      "chopped": false
+    }
+  ]
+}
