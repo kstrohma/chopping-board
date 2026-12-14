@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T04:34:15+00:00",
+  "generated_at": "2026-12-14T04:49:40+00:00",
   "league_id": 350513,
   "season": 2026,
   "week": 14,
-  "final": false,
-  "phase": "live",
+  "final": true,
+  "phase": "final",
   "sims": 50000,
   "rho": 0.15,
   "bust": 0.03,
   "teams_live": 5,
-  "players_yet_to_play": 5,
-  "players_finished": 35,
-  "players_in_progress": 5,
+  "players_yet_to_play": 0,
+  "players_finished": 40,
+  "players_in_progress": 0,
   "teams": [
     {
       "team": "Heads Will Roll",
@@ -30,30 +30,30 @@
     {
       "team": "Franchise Revolution",
       "team_id": 1805654,
-      "projection": 161.78906348112358,
-      "banked": 161.6399964,
-      "median": 161.7780151124928,
-      "p10": 161.7173243417475,
-      "p90": 161.860671949243,
+      "projection": 167.4399954,
+      "banked": 167.4399954,
+      "median": 167.4399954,
+      "p10": 167.4399954,
+      "p90": 167.4399954,
       "chop_prob": 0.0,
       "bottom2_prob": 0.0,
       "safety": 1.0,
       "starters": 8,
-      "to_play": 2
+      "to_play": 0
     },
     {
       "team": "The Chopfather",
       "team_id": 1805644,
-      "projection": 124.15961377436207,
+      "projection": 124.02000100000001,
       "banked": 124.02000100000001,
-      "median": 124.1460952633831,
-      "p10": 124.08281372415334,
-      "p90": 124.24001932439904,
+      "median": 124.02000100000001,
+      "p10": 124.02000100000001,
+      "p90": 124.02000100000001,
       "chop_prob": 0.0,
       "bottom2_prob": 0.0,
       "safety": 1.0,
       "starters": 8,
-      "to_play": 2
+      "to_play": 0
     },
     {
       "team": "Headless Vandemic",
@@ -72,16 +72,16 @@
     {
       "team": "Jouer Tellement Fort",
       "team_id": 1805649,
-      "projection": 121.45267412150399,
-      "banked": 121.36,
-      "median": 121.44525501090251,
-      "p10": 121.40304930992437,
-      "p90": 121.50528711316086,
+      "projection": 122.28,
+      "banked": 122.28,
+      "median": 122.28,
+      "p10": 122.28,
+      "p90": 122.28,
       "chop_prob": 0.0,
       "bottom2_prob": 0.0,
       "safety": 1.0,
       "starters": 8,
-      "to_play": 1
+      "to_play": 0
     }
   ]
 }

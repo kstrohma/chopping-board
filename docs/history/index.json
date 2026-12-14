@@ -103,6 +103,14 @@
       "archived_at": "2026-12-08T09:01:44+00:00",
       "json": "history/week-13.json",
       "csv": "history/week-13.csv"
+    },
+    {
+      "week": 14,
+      "chopped": "Heads Will Roll",
+      "low_score": 102.44,
+      "archived_at": "2026-12-14T04:49:32+00:00",
+      "json": "history/week-14.json",
+      "csv": "history/week-14.csv"
     }
   ]
 }
