@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:49:40+00:00",
+  "generated_at": "2026-12-14T08:44:15+00:00",
   "league_id": 350513,
   "season": 2026,
   "week": 14,
@@ -30,11 +30,11 @@
     {
       "team": "Franchise Revolution",
       "team_id": 1805654,
-      "projection": 167.4399954,
-      "banked": 167.4399954,
-      "median": 167.4399954,
-      "p10": 167.4399954,
-      "p90": 167.4399954,
+      "projection": 167.7399994,
+      "banked": 167.7399994,
+      "median": 167.7399994,
+      "p10": 167.7399994,
+      "p90": 167.7399994,
       "chop_prob": 0.0,
       "bottom2_prob": 0.0,
       "safety": 1.0,
