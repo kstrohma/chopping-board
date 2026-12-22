@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:56:30+00:00",
+  "generated_at": "2026-12-22T02:04:42+00:00",
   "league_id": 350513,
   "season": 2026,
   "week": 15,
@@ -11,7 +11,7 @@
   "teams_live": 4,
   "players_yet_to_play": 1,
   "players_finished": 31,
-  "players_in_progress": 0,
+  "players_in_progress": 1,
   "teams": [
     {
       "team": "Jouer Tellement Fort",
@@ -21,25 +21,11 @@
       "median": 111.2,
       "p10": 111.2,
       "p90": 111.2,
-      "chop_prob": 0.74614,
+      "chop_prob": 1.0,
       "bottom2_prob": 1.0,
-      "safety": 0.25386,
+      "safety": 0.0,
       "starters": 8,
       "to_play": 0
-    },
-    {
-      "team": "Headless Vandemic",
-      "team_id": 1805651,
-      "projection": 119.96,
-      "banked": 100.28,
-      "median": 117.37992826430258,
-      "p10": 106.77363289240124,
-      "p90": 134.7599013836528,
-      "chop_prob": 0.25386,
-      "bottom2_prob": 0.83846,
-      "safety": 0.74614,
-      "starters": 8,
-      "to_play": 1
     },
     {
       "team": "Franchise Revolution",
@@ -64,10 +50,24 @@
       "p10": 129.95999799999998,
       "p90": 129.95999799999998,
       "chop_prob": 0.0,
-      "bottom2_prob": 0.16154,
+      "bottom2_prob": 0.55908,
       "safety": 1.0,
       "starters": 8,
       "to_play": 0
+    },
+    {
+      "team": "Headless Vandemic",
+      "team_id": 1805651,
+      "projection": 133.04545069997505,
+      "banked": 118.48,
+      "median": 131.08802942734286,
+      "p10": 123.2020876800764,
+      "p90": 143.84296755667074,
+      "chop_prob": 0.0,
+      "bottom2_prob": 0.44092,
+      "safety": 1.0,
+      "starters": 8,
+      "to_play": 1
     }
   ]
 }
