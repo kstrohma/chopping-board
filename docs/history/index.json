@@ -111,6 +111,14 @@
       "archived_at": "2026-12-14T04:49:32+00:00",
       "json": "history/week-14.json",
       "csv": "history/week-14.csv"
+    },
+    {
+      "week": 15,
+      "chopped": "Jouer Tellement Fort",
+      "low_score": 111.2,
+      "archived_at": "2026-12-22T04:35:57+00:00",
+      "json": "history/week-15.json",
+      "csv": "history/week-15.csv"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T04:20:45+00:00",
+  "generated_at": "2026-12-22T04:36:03+00:00",
   "league_id": 350513,
   "season": 2026,
   "week": 15,
-  "final": false,
-  "phase": "live",
+  "final": true,
+  "phase": "final",
   "sims": 50000,
   "rho": 0.15,
   "bust": 0.03,
   "teams_live": 4,
-  "players_yet_to_play": 1,
-  "players_finished": 31,
-  "players_in_progress": 1,
+  "players_yet_to_play": 0,
+  "players_finished": 32,
+  "players_in_progress": 0,
   "teams": [
     {
       "team": "Jouer Tellement Fort",
@@ -50,7 +50,7 @@
       "p10": 129.95999799999998,
       "p90": 129.95999799999998,
       "chop_prob": 0.0,
-      "bottom2_prob": 2e-05,
+      "bottom2_prob": 0.0,
       "safety": 1.0,
       "starters": 8,
       "to_play": 0
@@ -58,16 +58,16 @@
     {
       "team": "Headless Vandemic",
       "team_id": 1805651,
-      "projection": 125.5129627340526,
+      "projection": 124.58,
       "banked": 124.58,
-      "median": 125.39175140725048,
-      "p10": 124.8915075410337,
-      "p90": 126.21228307301577,
+      "median": 124.58,
+      "p10": 124.58,
+      "p90": 124.58,
       "chop_prob": 0.0,
-      "bottom2_prob": 0.99998,
+      "bottom2_prob": 1.0,
       "safety": 1.0,
       "starters": 8,
-      "to_play": 1
+      "to_play": 0
     }
   ]
 }
