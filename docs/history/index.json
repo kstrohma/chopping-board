@@ -119,6 +119,14 @@
       "archived_at": "2026-12-22T04:35:57+00:00",
       "json": "history/week-15.json",
       "csv": "history/week-15.csv"
+    },
+    {
+      "week": 16,
+      "chopped": "The Chopfather",
+      "low_score": 77.36,
+      "archived_at": "2026-12-29T04:24:32+00:00",
+      "json": "history/week-16.json",
+      "csv": "history/week-16.csv"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-29T04:09:17+00:00",
+  "generated_at": "2026-12-29T04:24:38+00:00",
   "league_id": 350513,
   "season": 2026,
   "week": 16,
-  "final": false,
-  "phase": "live",
+  "final": true,
+  "phase": "final",
   "sims": 50000,
   "rho": 0.15,
   "bust": 0.03,
   "teams_live": 3,
-  "players_yet_to_play": 3,
-  "players_finished": 21,
-  "players_in_progress": 3,
+  "players_yet_to_play": 0,
+  "players_finished": 24,
+  "players_in_progress": 0,
   "teams": [
     {
       "team": "The Chopfather",
@@ -30,30 +30,30 @@
     {
       "team": "Franchise Revolution",
       "team_id": 1805654,
-      "projection": 156.04593752990934,
+      "projection": 153.34,
       "banked": 153.34,
-      "median": 155.68614353132682,
-      "p10": 154.2268527429918,
-      "p90": 158.09698904090763,
+      "median": 153.34,
+      "p10": 153.34,
+      "p90": 153.34,
       "chop_prob": 0.0,
       "bottom2_prob": 0.0,
       "safety": 1.0,
       "starters": 8,
-      "to_play": 1
+      "to_play": 0
     },
     {
       "team": "Headless Vandemic",
       "team_id": 1805651,
-      "projection": 106.56690101645518,
-      "banked": 103.7399999,
-      "median": 106.24932926981649,
-      "p10": 104.88206031236936,
-      "p90": 108.38989060105797,
+      "projection": 108.63999989999999,
+      "banked": 108.63999989999999,
+      "median": 108.63999989999999,
+      "p10": 108.63999989999999,
+      "p90": 108.63999989999999,
       "chop_prob": 0.0,
       "bottom2_prob": 1.0,
       "safety": 1.0,
       "starters": 8,
-      "to_play": 2
+      "to_play": 0
     }
   ]
 }

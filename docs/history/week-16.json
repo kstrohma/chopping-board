@@ -1,0 +1,27 @@
+{
+  "week": 16,
+  "final": true,
+  "archived_at": "2026-12-29T04:24:32+00:00",
+  "chopped": "The Chopfather",
+  "low_score": 77.36,
+  "teams": [
+    {
+      "team": "The Chopfather",
+      "team_id": 1805644,
+      "score": 77.36,
+      "chopped": true
+    },
+    {
+      "team": "Headless Vandemic",
+      "team_id": 1805651,
+      "score": 108.64,
+      "chopped": false
+    },
+    {
+      "team": "Franchise Revolution",
+      "team_id": 1805654,
+      "score": 153.34,
+      "chopped": false
+    }
+  ]
+}
