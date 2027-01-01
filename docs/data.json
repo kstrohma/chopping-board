@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:24:50+00:00",
+  "generated_at": "2027-01-01T04:39:59+00:00",
   "league_id": 350513,
   "season": 2026,
   "week": 17,
@@ -9,37 +9,37 @@
   "rho": 0.15,
   "bust": 0.03,
   "teams_live": 2,
-  "players_yet_to_play": 16,
-  "players_finished": 0,
-  "players_in_progress": 2,
+  "players_yet_to_play": 14,
+  "players_finished": 2,
+  "players_in_progress": 0,
   "teams": [
     {
       "team": "Headless Vandemic",
       "team_id": 1805651,
-      "projection": 133.17132824633177,
+      "projection": 132.73999799999999,
       "banked": 14.1,
-      "median": 127.61506576560745,
-      "p10": 96.21609459189278,
-      "p90": 165.662631811822,
-      "chop_prob": 0.7778,
+      "median": 127.21572204743936,
+      "p10": 95.97404643617736,
+      "p90": 165.2207708134643,
+      "chop_prob": 0.82184,
       "bottom2_prob": 1.0,
-      "safety": 0.22219999999999995,
+      "safety": 0.17815999999999999,
       "starters": 8,
-      "to_play": 8
+      "to_play": 7
     },
     {
       "team": "Franchise Revolution",
       "team_id": 1805654,
-      "projection": 164.825585036761,
-      "banked": 36.4,
-      "median": 158.42830294918403,
-      "p10": 123.37502945685038,
-      "p90": 201.58357683473443,
-      "chop_prob": 0.2222,
+      "projection": 170.409996,
+      "banked": 42.5,
+      "median": 164.10325904609186,
+      "p10": 129.37719615165057,
+      "p90": 206.57002796982908,
+      "chop_prob": 0.17816,
       "bottom2_prob": 1.0,
-      "safety": 0.7778,
+      "safety": 0.82184,
       "starters": 8,
-      "to_play": 8
+      "to_play": 7
     }
   ]
 }
